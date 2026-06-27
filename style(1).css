@@ -1,0 +1,8 @@
+body{font-family:Arial,sans-serif;background:#0f172a;color:white;margin:0}
+.navbar{padding:20px;background:#111827}
+.hero{text-align:center;padding:40px}
+.container{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px}
+.card{background:#1e293b;padding:20px;border-radius:12px}
+input,textarea{width:100%;margin:8px 0;padding:10px}
+button{padding:10px 15px;cursor:pointer}
+#preview{background:white;color:black;padding:15px;border-radius:8px;min-height:200px}
